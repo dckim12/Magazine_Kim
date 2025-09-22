@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me</title>
+  <link href="https://fonts.googleapis.com/css2?family=Schoolbell&display=swap" rel="stylesheet">
+  <style>
+  body {
+      margin: 0;
+      font-family: 'Schoolbell', cursive;
+      background-color: #1c1c1c;
+      color: #f5f5f5;
+      text-align: center;
+    }
+    .navbar {
+      background-color: #000;
+      padding: 10px 0;
+    }
+    .navbar a {
+      color: #f5f5f5;
+      text-decoration: none;
+      padding: 14px 20px;
+      font-size: 18px;
+    }
+    .navbar a:hover {
+      color: #999;
+    }
+
+        .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 30px;
+      padding: 50px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .text-box {
+      flex: 1;
+      text-align: left;
+    }
+    .text-box h1 {
+      margin-bottom: 20px;
+    }
+    .text-box p {
+      font-size: 18px;
+      line-height: 1.5;
+    }
+
+    
+    .image-box {
+      width: 350px;
+      height: 400px;
+      background-color: #2c2c2c;
+      border-radius: 15px;
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+    .image-box:hover {
+      transform: scale(1.02);
+    }
+    .image-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Bottom Boxes */
+    .bottom-boxes {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      max-width: 1000px;
+      margin: 50px auto;
+    }
+    .bottom-box {
+      flex: 1;
+      background-color: #2c2c2c;
+      border-radius: 15px;
+      padding: 20px;
+      transition: transform 0.3s;
+    }
+    .bottom-box:hover {
+      transform: scale(1.05);
+    }
+    .bottom-box h3 {
+      margin-bottom: 10px;
+    }
+    .bottom-box p {
+      font-size: 16px;
+      color: #ddd;
+    }
+  </style>
+</head>
+<body>
+
+ 
+  <div class="navbar">
+    <a href="index.html">Home</a>
+    <a href="about.html">About Me</a>
+    <a href="food.html">Food</a>
+    <a href="games.html">Games</a>
+    <a href="hobbies.html">Hobbies</a>
+  </div>
+
+   <div class="container">
+    <div class="text-box">
+      <h1>About Me</h1>
+      <p>I am a Grade 9 student from 9-Balingkilat at Philippine Science High<br> 
+      School.Born and raised in Angeles City, Pampanga. I am the youngest in<br>
+      my family.My favorite colors are black and gray, which is why my<br>
+      magazine’s background uses these colors.My birthday is on Sept 12,<br>
+      2010 and I am 15 yrs old.</p>
+    </div>
+    <div class="image-box">
+      <img src="https://i.ibb.co/Q3nc4wrC/IMG-0262.jpg" alt="My Photo">
+    </div>
+  </div>
+
+  <div class="bottom-boxes">
+    <div class="bottom-box">
+      <h3>Quick Fact 1</h3>
+      <p>I am a very picky eater and I hate sauces.</p>
+    </div>
+    <div class="bottom-box">
+      <h3>Quick Fact 2</h3>
+      <p>I love sleeping.</p>
+    </div>
+    <div class="bottom-box">
+      <h3>Quick Fact 3</h3>
+      <p>I love collecting stationary items.</p>
+    </div>
+  </div>
+
+</body>
+</html>
